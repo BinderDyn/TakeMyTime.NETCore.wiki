@@ -11,4 +11,4 @@ Here you can change the location of the database by prefixing the TakeMyTime2.db
 # Step 3: Start the program!
 
 Launch the application. After a short time it should display this screen:
-![Main screen](https://imgur.com/a/KjEfnLi)
+![Main screen](https://i.imgur.com/ZQnf4yR.png)
