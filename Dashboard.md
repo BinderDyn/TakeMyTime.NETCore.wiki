@@ -1,0 +1,1 @@
+The dashboard contains information and statistics about projects, assignments and overall working time on entries.
