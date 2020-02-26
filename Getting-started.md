@@ -5,7 +5,7 @@
 # Step 2: Configure your preferred database location
 
 Search the programs directory for the **TakeMyTime.WPF.dll.config** file and open it with a text editor of choice. Note that only the first entry in the file is relevant since you are probably using the production version. 
-![Configuration file](https://imgur.com/a/0VLjDDB)
+![Configuration file](https://i.imgur.com/pjycfaN.png)
 Here you can change the location of the database by prefixing the TakeMyTime2.db with a path to the preferred location. **DO NOT CHANGE** any other values in this file. Personally I prefer keeping such simple databases on my cloud so I can use the program on my desktop as well as on my notebook but this depends on you.
 
 # Step 3: Start the program!
