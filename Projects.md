@@ -1,4 +1,3 @@
-# Projects
 
 Projects are long-term goals you spend your worktime on. It can be as simple as daily vocabulary or more sophisticated like a new program you're coding. This depends on how you want to use the app. 
 
