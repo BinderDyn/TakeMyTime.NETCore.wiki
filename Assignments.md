@@ -12,3 +12,17 @@ The assignment overview contains controls to create, edit and delete the assignm
 
 ![Assignment overview](https://i.imgur.com/Mp71JQ2.png)
 
+## Creating Subtasks
+
+Navigate to the subtask overview of an assignment by clicking the blue button on the right corner. You will then be able to either create new subtasks or edit or delete existing subtasks. **It is important to note that only assignments with at least one subtask are able to track the time you need for an assignment**
+
+![Subtasks](https://i.imgur.com/Hk7Z8Gw.png)
+
+## Tracking your working time
+
+If you have at least created on subtasks for an assignment you can double click on it and start tracking your working time. If you want you can adjust the name of the entry but this will also work afterwards. If you then stop the time and click on the left button at the bottom, a new log entry will be created which can be found in the "Log entries"-menu item
+
+![Log entry](https://i.imgur.com/8SJmyvB.png)
+
+
+
