@@ -18,3 +18,5 @@ Launch the application. After a short time it should display this screen:
 You will need project categories to create a new project for you to keep track off. Project categories define what type of projects you work on. You can create as many project categories as you want but one is sufficient.
 
 ![Project category](https://i.imgur.com/Ldi2ee9.png)
+
+## Now you're all set! Create projects, define assignments (long term tasks), divide them in subtasks and start working while the program keeps track of the time you needed!
