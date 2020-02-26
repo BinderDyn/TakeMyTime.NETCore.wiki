@@ -1,0 +1,1 @@
+Log entries contain all your working time spent on projects, assignments and subtasks. You can filter by project, assignment and subtask in this order to refine your query. It is also possible to edit and delete log entries.
